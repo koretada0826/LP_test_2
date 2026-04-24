@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お申し込みフォーム</title>
+<link rel="stylesheet" href="form.css">
+</head>
+<body>
+<div class="container">
+  <header class="form-header">
+    <h1>お申し込みフォーム</h1>
+    <p class="subtitle">初回限定 2,980円（税込）・送料無料</p>
+  </header>
+
+  <form action="#" method="post" class="form">
+    <div class="field">
+      <label for="name">お名前 <span class="req">必須</span></label>
+      <input type="text" id="name" name="name" placeholder="山田 花子" required>
+    </div>
+
+    <div class="field">
+      <label for="kana">フリガナ <span class="req">必須</span></label>
+      <input type="text" id="kana" name="kana" placeholder="ヤマダ ハナコ" required>
+    </div>
+
+    <div class="field">
+      <label for="email">メールアドレス <span class="req">必須</span></label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required>
+    </div>
+
+    <div class="field">
+      <label for="tel">電話番号 <span class="req">必須</span></label>
+      <input type="tel" id="tel" name="tel" placeholder="090-1234-5678" required>
+    </div>
+
+    <div class="field">
+      <label for="zip">郵便番号 <span class="req">必須</span></label>
+      <input type="text" id="zip" name="zip" placeholder="123-4567" required>
+    </div>
+
+    <div class="field">
+      <label for="address">ご住所 <span class="req">必須</span></label>
+      <input type="text" id="address" name="address" placeholder="東京都千代田区..." required>
+    </div>
+
+    <div class="field">
+      <label for="quantity">ご注文数</label>
+      <select id="quantity" name="quantity">
+        <option value="1">1個</option>
+        <option value="2">2個</option>
+        <option value="3">3個</option>
+      </select>
+    </div>
+
+    <div class="field checkbox">
+      <label>
+        <input type="checkbox" name="agree" required>
+        <span>利用規約・プライバシーポリシーに同意する</span>
+      </label>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      <span>確認画面へ進む</span><span class="arrow">›</span>
+    </button>
+
+    <a href="index.html" class="back-link">← 戻る</a>
+  </form>
+</div>
+</body>
+</html>
